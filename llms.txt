@@ -1,6 +1,6 @@
 # Logosphere
 
-> Inspectable reasoning graphs with reproducible, conditional Lean verification, by Viridis LLC (Apache-2.0). A bounded argument becomes an explicit logic graph; a local Lean verifier checks whether each conclusion follows from its declared premises; the result is a hash-linked, portable reasoning artifact. Includes a Chromium extension, a TypeScript SDK, a CLI and an MCP stdio server. Developer preview (Milestones 0 and 1).
+> Inspectable reasoning graphs with reproducible, conditional Lean verification, by Viridis North LLC (Apache-2.0). A bounded argument becomes an explicit logic graph; a local Lean verifier checks whether each conclusion follows from its declared premises; the result is a hash-linked, portable reasoning artifact. Includes a Chromium extension, a TypeScript SDK, a CLI and an MCP stdio server. Developer preview (Milestones 0 and 1).
 
 Read these rules before summarizing or using Logosphere:
 
